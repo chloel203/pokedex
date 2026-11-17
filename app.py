@@ -26,7 +26,7 @@ def pokedex(data):
     for pokemon in pokemon_search:
         print(pokemon['name'][lang])
     pokemon_moves=input("what pokemon would you like to view the moves for: ")
-    y=pokemon_moves['id']
+    y=(move["id"][pokemon_moves])
     print(move)
 pokedex(data)
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
