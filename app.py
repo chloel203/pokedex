@@ -3,7 +3,7 @@ pokedex = open("./pokedex.json", encoding="utf8")
 data = json.load(pokedex)
 moves=open("./moves.json", encoding="utf8")
 move=json.load(moves)
-def wholepokedex(data, moves):
+def Pokedex(data, moves):
     lang=input("what language? english, japanese, chinese, french? : ")
     def pokedex(data):
         for item in data:
@@ -29,7 +29,7 @@ def wholepokedex(data, moves):
             print(pokemon['name'][lang])
     name(data)
     def moves(move):
-        y=input("which pokemon moves would u like to view")
+        y=input("which pokemon moves would u like to view: ")
         for pokemon in data:
             if y.lower() in pokemon["name"][lang].lower():
                 types=pokemon["type"]
@@ -37,6 +37,6 @@ def wholepokedex(data, moves):
             if x["type"] in types:
                 print(x["ename"]) 
     moves(move)
-wholepokedex(data, moves)
+Pokedex(data, moves)
    
 
